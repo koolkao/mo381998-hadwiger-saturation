@@ -1,0 +1,9 @@
+FCp`_ chi=3 eta=3 nonedges=14 -
+FEnbo chi=4 eta=4 nonedges=9 -
+FQjRo chi=4 eta=4 nonedges=10 -
+FQyuo chi=4 eta=4 nonedges=9 -
+FQyqw chi=4 eta=4 nonedges=9 -
+FQzuo chi=4 eta=4 nonedges=8 -
+FUZ~w chi=5 eta=5 nonedges=5 -
+FUxuo chi=4 eta=4 nonedges=8 -
+FUzro chi=4 eta=5 nonedges=7 -

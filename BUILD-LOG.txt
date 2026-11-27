@@ -1,0 +1,32 @@
+Build log: Lean v4.36.0 / Mathlib fc4f59e577feb1a4956671bc04ac18aaaf8cd842, from-scratch build of this package's two modules (.lake/build removed first; Mathlib already compiled), 2026-11-27T20:15Z.
+Unedited lake output. The warning lines (and the ⚠ marks) are Lake's notice that Mathlib supports the new module system and that the files do not start with `module`; they are not proof warnings.
+
+$ lake build
+⚠ [18250/18255] Built MO381998 (24s)
+warning: MO381998.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18251/18255] Ran MO381998:irArts
+warning: MO381998.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+ℹ [18253/18255] Built Check (14s)
+info: Check.lean:134:0: 'MO381998.answer' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Check.lean:135:0: 'MO381998.mo381998' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Check.lean:136:0: 'MO381998.hadwiger_G9' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Check.lean:137:0: 'MO381998.hadwiger_sup_edge' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Check.lean:138:0: 'MO381998.chromatic_G9' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Check.lean:139:0: 'MO381998.hadwigerNumber_sup_edge_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Check.lean:140:0: 'MO381998Check.check_answer' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Check.lean:141:0: 'MO381998Check.check_eta_add_edge' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (18255 jobs).
+
+$ grep -nwE "sorry|admit|axiom|native_decide|implemented_by|extern|unsafe|partial|opaque|csimp" MO381998.lean Check.lean
+(no matches)
+
+$ wc -l MO381998.lean Check.lean
+     406 MO381998.lean
+     141 Check.lean
+     547 total
+
+Left to Solve version (not part of this package): the same proof, with the definitions of HasCompleteMinor and
+hadwigerNumber taken from the statement file statements/mo-381998.lean, checked with that venue's checker
+(tools/check.sh) on its pinned Lean v4.33.1 / Mathlib 0df444a, 2026-11-27:
+  statement: accepted - the statement compiles; it now needs a human review of the translation
+  proof:     accepted - kernel accepted; axioms within propext, Classical.choice, Quot.sound

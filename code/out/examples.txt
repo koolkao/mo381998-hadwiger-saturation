@@ -1,0 +1,6 @@
+HQyu~x} chi=5 eta=5 nonedges=11 ALL-INCREASE
+HUZurzm chi=5 eta=5 nonedges=12 ALL-INCREASE
+HUzvvx} chi=5 eta=6 nonedges=9 ALL-INCREASE
+IQyuz~{~w chi=6 eta=6 nonedges=11 ALL-INCREASE
+IUZurzm~w chi=6 eta=6 nonedges=12 ALL-INCREASE
+IUzvvx}~w chi=6 eta=7 nonedges=9 ALL-INCREASE

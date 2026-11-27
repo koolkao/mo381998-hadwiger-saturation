@@ -1,0 +1,16 @@
+GCRdrs chi=4 eta=4 nonedges=14 -
+GCp`f{ chi=4 eta=4 nonedges=14 -
+GCpdrk chi=4 eta=4 nonedges=14 -
+GCrbds chi=4 eta=5 nonedges=14 -
+GCrdrk chi=4 eta=5 nonedges=13 -
+GCqjbc chi=4 eta=5 nonedges=15 -
+GCqjfc chi=4 eta=5 nonedges=14 -
+GCqnbs chi=4 eta=5 nonedges=13 -
+GEnbv{ chi=5 eta=5 nonedges=9 -
+GQjRv{ chi=5 eta=5 nonedges=10 -
+GQjuv{ chi=5 eta=5 nonedges=9 -
+GQyuv{ chi=5 eta=5 nonedges=9 -
+GQz^f{ chi=5 eta=5 nonedges=8 -
+GUZuv{ chi=5 eta=5 nonedges=8 -
+GUZ~~{ chi=6 eta=6 nonedges=5 -
+GUzrv{ chi=5 eta=6 nonedges=7 -

@@ -1,0 +1,7 @@
+3 connected 2 vertex-critical non-complete 0 examples []
+4 connected 6 vertex-critical non-complete 0 examples []
+5 connected 21 vertex-critical non-complete 1 examples []
+6 connected 112 vertex-critical non-complete 1 examples []
+7 connected 853 vertex-critical non-complete 9 examples []
+8 connected 11117 vertex-critical non-complete 16 examples []
+9 connected 261080 vertex-critical non-complete 369 examples [('HQyu~x}', 5), ('HUZurzm', 5), ('HUzvvx}', 6)]

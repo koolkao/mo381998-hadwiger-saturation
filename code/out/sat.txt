@@ -1,0 +1,16 @@
+cbar n=9 K_6: SAT model-verified [[0], [1, 5], [2], [3, 7], [4, 8], [6]]
+cbar n=9 K_7: UNSAT
+pbar n=9 K_7: SAT model-verified [[0], [1, 5], [2], [3, 7], [4], [6], [8]]
+pbar n=9 K_8: UNSAT
+cbar n=13 K_9: SAT model-verified [[0], [1, 6], [2], [3, 11], [4, 7], [5], [8], [9, 12], [10]]
+cbar n=13 K_10: UNSAT
+pbar n=13 K_10: SAT model-verified [[0], [1, 5], [2], [3, 9], [4], [6], [7, 11], [8], [10], [12]]
+pbar n=13 K_11: UNSAT
+cbar n=17 K_12: SAT model-verified [[0], [1, 9], [2], [3, 13], [4], [5, 11], [6], [7, 15], [8], [10], [12, 16], [14]]
+cbar n=17 K_13: UNSAT
+pbar n=17 K_13: SAT model-verified [[0], [1, 5], [2], [3, 7], [4], [6], [8], [9, 13], [10], [11, 15], [12], [14], [16]]
+pbar n=17 K_14: UNSAT
+HQyu~x} K_5: SAT model-verified [[3], [4, 7], [5], [6], [8]]
+HQyu~x} K_6: UNSAT
+HUZurzm K_5: SAT model-verified [[0], [2, 4], [3, 7], [5, 8], [6]]
+HUZurzm K_6: UNSAT
