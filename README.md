@@ -30,7 +30,7 @@ conjecture with the fewest vertices, and the most edges among those, would have 
 
 The smallest case is the complement of C_9 (χ = 5, η = 6, and η = 7 after adding any missing edge). A computer census
 shows that no graph on 8 or fewer vertices works, that exactly three graphs on 9 vertices work, and exactly three on
-10 vertices (NOTE.md §5; two independent programs for n ≤ 9, the C programs alone for n = 10 in this version). These examples satisfy Hadwiger's conjecture (χ ≤ η); the question asks only for the
+10 vertices (NOTE.md §5; two independent programs for n ≤ 10). These examples satisfy Hadwiger's conjecture (χ ≤ η); the question asks only for the
 listed properties.
 
 NOTE.md gives a short self-contained proof (§3), the remarks (§4), the census (§5) and the literature (§7).

@@ -1,0 +1,1 @@
+10 part 1/3 connected 3909874 vertex-critical non-complete 2003 examples [('IQyuz~{~w', 6), ('IUzvvx}~w', 7)]

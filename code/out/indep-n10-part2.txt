@@ -1,0 +1,1 @@
+10 part 2/3 connected 3175898 vertex-critical non-complete 2027 examples [('IUZurzm~w', 6)]

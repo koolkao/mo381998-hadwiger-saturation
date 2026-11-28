@@ -16,7 +16,7 @@ abstract: >-
   upper-bound count is Ivanco's Corollary 1; vertex-criticality is a case of Pedersen-Plummer-Toft (2016,
   Theorem 2.6). Not found in print as far as we have searched: the use of these values to answer the question
   (for n >= 7 they differ exactly when n = 1 mod 4, which is immediate from the formulas); a census of all graphs on at most 10 vertices (no example on 8 or fewer vertices, exactly three on
-  9 and three on 10; C programs for n <= 10, reproduced by an independent Python program for n <= 9); the two sporadic 9-vertex examples
+  9 and three on 10; C programs for n <= 10, reproduced by an independent Python program for n <= 10); the two sporadic 9-vertex examples
   (one is the complement of the Petersen graph minus a vertex). Lean-checked (Lean 4 / Mathlib v4.36.0, axioms
   propext, Classical.choice, Quot.sound): the complement of C_9 is connected, non-complete, vertex-critical with
   chi = 5, has eta = 6, and has eta = 7 after adding any missing edge. Written by Claude Code agents directed by the

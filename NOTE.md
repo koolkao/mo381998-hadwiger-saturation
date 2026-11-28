@@ -181,8 +181,8 @@ non-complete, vertex-critical, and every added edge raises η. The counts below 
 | 10 | 11 716 571 | 9 808 209 | 5 529 | 3 |
 
 Every connected graph on at most 2 vertices is complete. The column "of minimum degree ≥ 2" is the input of the C
-programs (`code/out/vc<n>.count`); the column "connected graphs" is the input of the Python program for n ≤ 9
-(`code/out/indep-n3-9.txt`) and the known number of connected graphs for n = 10.
+programs (`code/out/vc<n>.count`); the column "connected graphs" is the input of the Python program
+(`code/out/indep-n3-9.txt` and, for n = 10, `code/out/indep-n10-part*.txt`) and agrees with the known numbers of connected graphs.
 
 The three examples on 9 vertices (graph6):
 
@@ -209,8 +209,9 @@ The three examples on 10 vertices are these three with a universal vertex added 
     enumerates only set partitions of V into t blocks.
 - **Python program (independent).** `code/indep.py` is a separate implementation with networkx: no degree filter,
   its own backtracking colouring and its own set-partition generator. It reproduces every count and every example
-  for n ≤ 9 (`code/out/indep-n3-9.txt`). Its run for n = 10 (three parts, `code/out/indep-n10-part*.txt`) was still
-  in progress when this version was prepared, so **the n = 10 row rests on the C programs alone** in this version.
+  for n ≤ 10: `code/out/indep-n3-9.txt` for n ≤ 9, and for n = 10 three parts (`code/out/indep-n10-part*.txt`:
+  4 630 799 + 3 909 874 + 3 175 898 = 11 716 571 connected graphs, 1 499 + 2 003 + 2 027 = 5 529 non-complete
+  vertex-critical graphs, and the same three examples).
   Both programs take one graph per isomorphism class from nauty's `geng`.
 - **SAT (selected graphs).** `code/sat/minorsat.py` encodes "G has a K_t-model" (blocks need not cover V) for the
   CaDiCaL SAT solver and re-checks every satisfying model with networkx. It confirms η for the complements of C_n and

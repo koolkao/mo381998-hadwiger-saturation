@@ -1,0 +1,1 @@
+10 part 0/3 connected 4630799 vertex-critical non-complete 1499 examples []
