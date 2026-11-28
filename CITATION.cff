@@ -22,7 +22,7 @@ abstract: >-
   chi = 5, has eta = 6, and has eta = 7 after adding any missing edge. Written by Claude Code agents directed by the
   author, who is responsible for the work. The quoted question text is by Dominic van der Zypen, CC BY-SA 4.0.
 version: 1.0.0
-date-released: 2026-11-27
+date-released: 2026-11-28
 license: Apache-2.0
 repository-code: "https://github.com/koolkao/mo381998-hadwiger-saturation"
 keywords: [Hadwiger number, graph minors, vertex-critical graphs, Hadwiger's conjecture, complement of a cycle, Lean 4, MathOverflow]
