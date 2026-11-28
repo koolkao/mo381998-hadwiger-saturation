@@ -102,7 +102,7 @@ independent Python census (hours for n = 10). The outputs are in `code/out/`.
 
 ## 6. Authorship, AI disclosure, license
 
-- Ming-Chih Kao (Stanford University, GitHub @koolkao).
+- Ming-Chih Kao (GitHub @koolkao).
 - The proofs, the Lean code, the programs and this text were written by Claude Code agents (Anthropic) directed by
   the owner. Independent automated reviews checked the mathematics (Fable 5.2, Astra 6.2, Gemini 4 Neon) and the
   package before publication (Astra 6.2 and Gemini 4 Neon, separately).

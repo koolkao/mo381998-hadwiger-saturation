@@ -4,7 +4,7 @@ title: "A vertex-critical graph in which every added edge raises the Hadwiger nu
 authors:
   - family-names: Kao
     given-names: Ming-Chih
-    affiliation: Stanford University
+    orcid: "https://orcid.org/0000-0001-7274-9430"
 type: software
 abstract: >-
   Answer to MathOverflow 381998 (van der Zypen 2021), which asks for a connected, non-complete, vertex-critical

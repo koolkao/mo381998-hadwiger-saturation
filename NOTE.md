@@ -1,6 +1,6 @@
 # The complement of C_{4k+1}: an answer to MathOverflow 381998
 
-Ming-Chih Kao (Stanford University), 27 November 2026. Lean 4 / Mathlib files: `MO381998.lean` (proof) and
+Ming-Chih Kao, 27 November 2026. Lean 4 / Mathlib files: `MO381998.lean` (proof) and
 `Check.lean` (restatement and axiom report). Section 6 lists exactly what is machine-checked.
 
 *AI disclosure.* The proofs, the Lean code, the programs and this text were written by Claude Code agents (Anthropic)
